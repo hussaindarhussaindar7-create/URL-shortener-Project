@@ -2,11 +2,11 @@ import express from 'express'
 import mongoose from 'mongoose'
 import { shortUrl } from './Controllers/Url.js';
 import { getoriginalUrl } from './Controllers/Url.js';
-const app = express()
+try { process.loadEnvFile(); } catch {} const app = express()
 
 app.use(express.urlencoded({extended: true}))
 mongoose.connect(
-   "mongodb+srv://hailuomonu_db_user:xkHJvXAhyfNY3IdL@cluster0.i3uti3g.mongodb.net/",{
+   process.env.MONGO_URI,{
     dbName: "Nodejs_Mastery_Course" 
    }
    
