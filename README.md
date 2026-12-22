@@ -24,7 +24,7 @@ A URL shortener built with Node.js, Express, and MongoDB. Submit a long URL to g
    npm install
    ```
 
-2. Configure your own MongoDB connection through environment variables before running the app. Never commit real credential values.
+2. Copy `.env.example` to `.env` and fill in `MONGO_URI` with your own MongoDB connection string. Never commit real credential values.
 
 3. Start the server:
 
